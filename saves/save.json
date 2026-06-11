@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "timestamp": 1781177143.3203387,
+  "player_x": 800.0,
+  "player_y": 540.0,
+  "health": 100.0,
+  "hunger": 83.77500000001476,
+  "hydration": 72.95833333331181,
+  "stamina": 100.0,
+  "unlocked_abilities": [],
+  "discovered_landmarks": [],
+  "journal_entries": [],
+  "current_biome": 6,
+  "day_time": 0.5253833333333592,
+  "total_days": 0,
+  "world_seed": 42,
+  "npc_relations": {},
+  "completed_quests": [],
+  "pheromone_marks": []
+}
